@@ -19,6 +19,10 @@
     p { margin:0 0 30px; }
     main a { color:#1f6fd1; text-decoration:none; }
     a:hover { text-decoration:underline; }
+    .avatar { margin:0 0 30px; text-align:center; }
+    .avatar splattie-widget { margin:0 auto; border-radius:50%; overflow:hidden; }
+    .avatar figcaption { margin-top:8px; font:13px "Segoe UI", system-ui, sans-serif; color:#888; }
+    .avatar figcaption a { color:#666; text-decoration:underline; }
   </style>
 </head>
 <body>
@@ -33,6 +37,12 @@
   <main>
     <section id="about">
       <h1>About</h1>
+
+      <figure class="avatar">
+        <splattie-widget src="fermin.splattie" background="#000000" width="220px" height="220px"
+          style="display:block; width:220px; height:220px"></splattie-widget>
+        <figcaption>Based on: <a href="https://github.com/affromero/splattie">Splattie</a></figcaption>
+      </figure>
 
       <p>I'm Fermín Rivero Sotelo and this is my website.</p>
 
@@ -53,5 +63,6 @@
         or get in touch by <a href="mailto:contact@friverosotelo.co">email</a>.</p>
     </section>
   </main>
+<script src="https://unpkg.com/@afromero/splattie-widget@0.3.3/dist/splattie-widget.cdn.js"></script>
 </body>
 </html>
